@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed Diario</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="mx-auto flex min-h-screen w-full max-w-3xl flex-col gap-6 px-3 py-8 sm:px-6">
+    <header class="text-center">
+      <h1 class="bg-gradient-to-r from-amber-500 via-pink-600 to-indigo-600 bg-clip-text text-4xl font-black tracking-tight text-transparent sm:text-5xl">
+        Feed Diario
+      </h1>
+      <p class="mt-2 text-sm text-gray-600">Momentos reales de una semana normal</p>
+    </header>
+
+    <section class="flex flex-col gap-5" aria-label="Lista de publicaciones">
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=11" alt="Avatar de la usuaria Paula" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">paula.calle</p>
+              <h2 class="text-sm text-gray-600">Café antes del trabajo</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-25" class="text-sm font-medium text-gray-500">25/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Taza de cafe en una mesa de cafeteria" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg>
+            </button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg>
+            </button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg>
+            </button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg>
+          </button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 214 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">27 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Parada rápida antes de entrar a la oficina. Este café me salva todas las mañanas.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=13" alt="Avatar del usuario Diego" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">diego.ruta</p>
+              <h2 class="text-sm text-gray-600">Atardecer en el parque</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-24" class="text-sm font-medium text-gray-500">24/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1472120435266-53107fd0c44a?auto=format&fit=crop&w=1200&q=80" alt="Atardecer en un parque urbano" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 486 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">92 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Salí a correr y terminé sentado mirando el cielo. Plan sencillo, día redondo.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=20" alt="Avatar de la usuaria Camila" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">camila.hogar</p>
+              <h2 class="text-sm text-gray-600">Mercado de sábado</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-23" class="text-sm font-medium text-gray-500">23/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1200&q=80" alt="Puestos de frutas y verduras en un mercado" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 178 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">45 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Compras de la semana hechas. Volví con pan recién horneado y fruta de temporada.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=32" alt="Avatar de la usuaria Sara" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">sara.foodie</p>
+              <h2 class="text-sm text-gray-600">Almuerzo en casa</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-22" class="text-sm font-medium text-gray-500">22/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80" alt="Plato de comida casera servido en una mesa" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 301 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">33 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Hoy tocó menú simple: pasta, ensalada y sobremesa larga con mi hermana.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=55" alt="Avatar del usuario Mateo" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">mateo.urbano</p>
+              <h2 class="text-sm text-gray-600">Trayecto en bici</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-21" class="text-sm font-medium text-gray-500">21/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1471506480208-91b3a4cc78be?auto=format&fit=crop&w=1200&q=80" alt="Bicicleta apoyada en una calle de ciudad" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 267 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">18 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Evité el tráfico y llegué en 20 minutos. Cada vez uso más la bici para moverme.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=41" alt="Avatar de la usuaria Laura" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">laura.estudia</p>
+              <h2 class="text-sm text-gray-600">Tarde de biblioteca</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-20" class="text-sm font-medium text-gray-500">20/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1200&q=80" alt="Mesa de estudio en una biblioteca" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 152 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">61 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Dos horas concentrada y checklist completo. Ahora sí, descanso merecido.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=47" alt="Avatar del usuario Nico" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">nico.music</p>
+              <h2 class="text-sm text-gray-600">Lluvia y playlist</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-19" class="text-sm font-medium text-gray-500">19/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=1200&q=80" alt="Gotas de lluvia en una ventana" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 193 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">12 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Tarde de lluvia, auriculares y té caliente. No necesito mucho más.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=15" alt="Avatar de la usuaria Valeria" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">valeria.cultura</p>
+              <h2 class="text-sm text-gray-600">Mural del barrio</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-18" class="text-sm font-medium text-gray-500">18/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=1200&q=80" alt="Mural de arte urbano en una pared" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 377 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">76 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Pasé por esta calle mil veces y recién hoy me detuve a mirar el mural completo.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=58" alt="Avatar del usuario Alex" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">alex.weekend</p>
+              <h2 class="text-sm text-gray-600">Escapada al mar</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-17" class="text-sm font-medium text-gray-500">17/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Playa con olas y cielo despejado" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 558 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">104 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Domingo corto pero perfecto: sol, paseo por la orilla y vuelta a casa temprano.</p>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+        <header class="flex items-center justify-between border-b border-gray-100 px-4 py-3">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/80?img=61" alt="Avatar de la usuaria Irene" class="h-10 w-10 rounded-full border border-gray-200 object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold leading-tight text-gray-900">irene.noches</p>
+              <h2 class="text-sm text-gray-600">Cena con amigos</h2>
+            </div>
+          </div>
+          <time datetime="2026-05-16" class="text-sm font-medium text-gray-500">16/05</time>
+        </header>
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" alt="Mesa de cena con amigos" class="h-80 w-full object-cover" loading="lazy">
+        <div class="flex items-center justify-between px-4 pt-3 text-gray-700">
+          <div class="flex items-center gap-4">
+            <button type="button" aria-label="Me gusta" class="transition hover:text-pink-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg></button>
+            <button type="button" aria-label="Comentar" class="transition hover:text-sky-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 9h9m-9 3h5.25M6.75 3.75h10.5a3 3 0 0 1 3 3v10.5a3 3 0 0 1-3 3H6.75a3 3 0 0 1-3-3V6.75a3 3 0 0 1 3-3Z"/></svg></button>
+            <button type="button" aria-label="Compartir" class="transition hover:text-indigo-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m18 8.25 3-3m0 0-3-3m3 3H10.5A4.5 4.5 0 0 0 6 9.75v.75"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 15.75h10.5a4.5 4.5 0 0 0 4.5-4.5v-.75"/></svg></button>
+          </div>
+          <button type="button" aria-label="Guardar" class="transition hover:text-amber-600"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 3.75H6.75A2.25 2.25 0 0 0 4.5 6v14.25l7.5-4.5 7.5 4.5V6a2.25 2.25 0 0 0-2.25-2.25Z"/></svg></button>
+        </div>
+        <p class="px-4 pt-2 text-sm font-semibold text-gray-800">A 329 personas les gusta esto</p>
+        <p class="px-4 pt-1 text-sm text-gray-500">39 comentarios</p>
+        <p class="px-4 py-4 text-gray-700">Nos juntamos sin plan y terminamos cerrando la semana entre risas y buena comida.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
